@@ -40,6 +40,7 @@ Deterministic "can this action happen?" decision engines — the allow/deny half
 The "who approved this, and prove it" half — escalating consequential actions to a named human.
 
 - [Permission Protocol](https://permissionprotocol.com) - Enforcement layer that routes consequential agent actions to a named human signer and produces an immutable receipt per action, including a GitHub Action that gates AI-generated pull requests and an MCP proxy that enforces policy on tool calls. *(maintainer project)*
+- [Casama safety rules](https://github.com/casama-ai/casama/tree/main/packages/safety) - Open (AGPL-3.0) rules that decide when a Casama AI teammate pauses for a person's approval before risky actions such as sending, paying or deleting; the Casama server engine is closed. *(maintainer project)*
 - [HumanLayer](https://www.humanlayer.dev/) - API and SDK to add human approval and human-as-a-tool steps to AI agents.
 - [LangGraph human-in-the-loop](https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/) - Interrupt and approve primitives for pausing an agent graph for human review.
 
