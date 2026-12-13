@@ -72,6 +72,7 @@ The "who approved this, and prove it" half — escalating consequential actions 
 ## Articles & Guides
 
 - [Permission Protocol × OWASP Agentic Top 10 mapping](https://permissionprotocol.com/compliance/owasp) - Honest control-by-control mapping (6 direct, 3 partial, 1 paired) of the human-approval and named-signer half of the OWASP framework.
+- [Yople delegation review](https://yople.org/workflows/agent-delegation-boundaries) - A worked exercise for checking whether a subagent’s proposed action stays within the scope and expiry of every parent mandate.
 
 ## Contributing
 
