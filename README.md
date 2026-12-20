@@ -50,6 +50,7 @@ The "who approved this, and prove it" half — escalating consequential actions 
 
 ## Audit Trails, Receipts & Provenance
 
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Self-hosted AGPL-3.0 runtime for recording structured agent evidence and verifying audit exports; export verification alone does not establish that an external action occurred.
 - [OpenTelemetry GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) - Emerging standard for instrumenting LLM and agent traces; the observability layer beneath audit.
 - [Sigstore](https://www.sigstore.dev/) - Keyless signing and transparency logs; the signing primitives under tamper-evident action records.
 
