@@ -50,6 +50,7 @@ The "who approved this, and prove it" half — escalating consequential actions 
 
 ## Audit Trails, Receipts & Provenance
 
+- [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway) - Links an agent's read approval to a versioned metric and a query outcome so a reviewer can check the exported evidence offline. *(maintainer project)*
 - [OpenTelemetry GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) - Emerging standard for instrumenting LLM and agent traces; the observability layer beneath audit.
 - [Sigstore](https://www.sigstore.dev/) - Keyless signing and transparency logs; the signing primitives under tamper-evident action records.
 
